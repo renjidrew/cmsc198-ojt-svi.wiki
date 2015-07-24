@@ -8,7 +8,10 @@ Because some of their clients are government agencies and since there are hardly
 
 I was successful in developing the API and got 96% evaluation. The only problem was that it had difficulties in detecting Chinese names because, generally, Chinese surnames have only one syllable like Yap, Uy, and Ching. Therefore, I recommended that they should consult a linguistic expert in order to address this problem.
 
-Sources:
+**Sources:**
+
 [1] http://cs.anu.edu.au/~Peter.Christen/publications/christen2014anu-data-matching-slides.pdf 
+
 [2] Christen, P. 2012. Data Matching: Concepts and Techniques for Record Linkage, Entity Resolution, and Duplicate Detection. Heidelberg: Springer.
+
 [3] https://cs.anu.edu.au/techreports/2006/TR-CS-06-02.pdf
