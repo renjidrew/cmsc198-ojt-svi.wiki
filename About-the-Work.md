@@ -4,19 +4,19 @@ I was asked to program the card game "War" to further test my Java programming s
 
 Below is a snippet of the toString() method.
 
-	@Override
-	public String toString() {
-		StringBuilder temp = new StringBuilder(10);
+    @Override
+    public String toString() {
+        StringBuilder temp = new StringBuilder(10);
 		
-		switch(suit){
-			case CLUBS: temp.append("C"); break;
-			case SPADES: temp.append("S"); break;
-			case HEARTS: temp.append("H"); break;
-			case DIAMONDS: temp.append("D"); break;
-			default: break;
-		}
-                //other code here
-   }
+        switch(suit){
+            case CLUBS: temp.append("C"); break;
+            case SPADES: temp.append("S"); break;
+            case HEARTS: temp.append("H"); break;
+            case DIAMONDS: temp.append("D"); break;
+            default: break;
+        }
+        //other code here
+    }
 
 After that, I was asked to do a simulator of the game Solitaire. This proved to be a daunting task.
 
