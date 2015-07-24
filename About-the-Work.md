@@ -16,7 +16,7 @@ Below is a snippet of the toString() method.
 			default: break;
 		}
                 //other code here
-        }
+   }
 
 After that, I was asked to do a simulator of the game Solitaire. This proved to be a daunting task.
 
